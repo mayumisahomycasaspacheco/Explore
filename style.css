@@ -1,4 +1,6 @@
 body {
+    color: #111b21;
+    background: #fffaf0;
     max-width: 500px;
     margin: 0 auto;
     padding: 20px;
@@ -11,14 +13,38 @@ input {
 .burbuja {
     padding: 10px;
     border-radius: 15px;
-    max-width: 70%;
 }
 
 .tuya {
-    background: #2f6bff;
+    background: #c9a66b;
     margin-left: auto;
+    max-width: 7%;
 }
 
 .extraterrestre {
-    background: #5b3fa0;
+    background: #c9a66b;
+    max-width: 70%;
+}
+
+.postal {
+  position: relative;
+  background: #fffaf0;
+  border: 2px dashed #c9a66b;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 24px 0;
+}
+
+.postal img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.postal .mensaje {
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+input[type="range"] {
+  accent-color: #c9a66b;
 }

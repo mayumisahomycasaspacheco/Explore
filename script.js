@@ -1,4 +1,4 @@
-const nombres = ["Próxima Centauri", "Sirio", "Tau Ceti", "TRAPPIST-1", "Centro de la Vía Láctea"];
+const nombres = ["Proxima Centauri", "Sirius", "Tau Ceti", "TRAPPIST-1", "Center of the Milky Way"];
 
 const distancias = [4, 9, 12, 40, 26000];
 
@@ -20,19 +20,23 @@ function actualizar() {
     total.textContent = dobles;
 
     if (años < 5) {
-        extraterrestre.textContent = "Me dejaste en visto... durante unos años.";
+        extraterrestre.textContent = "You left me on read... for a few years.";
     }
 
-    else if (años < 15) {
-        extraterrestre.textContent = "Cuando te conteste, ya habrás terminado la universidad.";
+    else if (años < 10) {
+        extraterrestre.textContent = "By the time I reply, you'll have finished college.";
+    }
+
+    else if (años < 40) {
+        extraterrestre.textContent = "Almost a human lifetime. Better send long messages.";
     }
 
     else if (años < 100) {
-        extraterrestre.textContent = "Casi una vida humana. Mejor manda mensajes largos.";
+        extraterrestre.textContent = "Is it really you?";
     }
 
     else {
-        extraterrestre.textContent = "Mi respuesta llegará cuando la humanidad sea otra cosa. O no esté.";
+        extraterrestre.textContent = "My reply will arrive when humanity is something else. Or isn't around.";
     }
 }
 
