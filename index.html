@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Explore</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>¿Podemos hablar con un alien por WhatsApp?</h1>
+    <p>Mueve el control para elegir a dónde mandar tu mensaje:</p>
+
+    <input type="range" id="control" min="0" max="4" value="0">
+    <h3 id="lugar"></h3>
+
+    <div class="burbuja tuya">Hola</div>
+    <p>Tu "hola" tarda <span id="ida"></span> años en llegar.</p>
+    <div class="burbuja extraterrestre" id="extraterrestre"></div>
+    <p>Su respuesta tarda otros <span id="vuelta"></span> años.</p>
+
+    <h2>Total: <span id="total"></span> años de conversación</h2>
+
+    <script src="script.js"></script>
+  </body>
+</html>
